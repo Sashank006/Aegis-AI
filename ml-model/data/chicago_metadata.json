@@ -1,0 +1,20 @@
+{
+  "city": "Chicago",
+  "state": "Illinois",
+  "coordinates": [
+    41.8781,
+    -87.6298
+  ],
+  "common_issues": [
+    "Potholes (winter freeze-thaw damage)",
+    "Broken streetlights (aging infrastructure)",
+    "Damaged sidewalks (tree roots, weather)",
+    "Street flooding (drainage issues)"
+  ],
+  "dataset_sources": [
+    "Demo sample data",
+    "Chicago-style infrastructure issues"
+  ],
+  "total_images": 8,
+  "demo_mode": true
+}
